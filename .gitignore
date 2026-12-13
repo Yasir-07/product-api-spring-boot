@@ -36,3 +36,5 @@ build/
 ### db ###
 data/
 
+data/
+.DS_Store
