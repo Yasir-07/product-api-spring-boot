@@ -40,4 +40,12 @@ public class ProductService {
         }
         productRepository.deleteById(id);
     }
+
+    public List<Product> searchProduct(String name){
+        if (name == null || name.isBlank()){
+            return this.getAllProducts();
+        }
+        return productRepository.findByNameContainingIgnoreCase(name);
+
+    }
 }
